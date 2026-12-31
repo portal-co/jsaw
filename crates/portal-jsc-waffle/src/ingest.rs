@@ -77,7 +77,7 @@ pub fn parse_module_source_lazy(path: &str, source: &str) -> Result<SModule, Con
     );
     let mut parser = Parser::new_from(lexer);
     parser.set_ctx(
-        parser.ctx() | Context::Module | Context::CanBeModule | Context::TopLevel | Context::Strict,
+        parser.ctx() | Context::Module | Context::Strict,
     );
     parser
         .parse_shebang()

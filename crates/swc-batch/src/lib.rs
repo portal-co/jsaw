@@ -181,13 +181,13 @@ impl VisitMut for SourceMapper {
                             sym: Atom::new("toString"),
                         }),
                         function: Box::new(Function {
+                            this_param: None,
                             params: vec![],
                             decorators: vec![],
                             span: f.span(),
                             ctxt: f.function.ctxt.clone(),
-                            body: Some(BlockStmt {
+                            body: Some(swc_ecma_ast::FunctionBody {
                                 span: f.span(),
-                                ctxt: f.function.ctxt.clone(),
                                 stmts: vec![Stmt::Return(ReturnStmt {
                                     span: f.span(),
                                     arg: Some(Box::new(Expr::Lit(Lit::Str(Str {

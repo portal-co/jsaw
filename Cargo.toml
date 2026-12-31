@@ -22,8 +22,8 @@ portal-pc-waffle = {version="^0.6.0-alpha.1",git="https://github.com/portal-co/w
 # the DreamComp repo; DreamComp consumes it from this repo during the
 # migration.
 dreamcompiler-ffi-sig = { path = "crates/dreamcompiler-ffi-sig" }
-dreamcompiler-minibc = { git = "https://github.com/portal-co/dreamcomp.git", features = ["interp"] }
-dreamcompiler-minibc-c-interp = { git = "https://github.com/portal-co/dreamcomp.git" }
+dreamcompiler-minibc = { git = "https://github.com/portal-co/dreamcomp-oss.git", features = ["interp"] }
+dreamcompiler-minibc-c-interp = { git = "https://github.com/portal-co/dreamcomp-oss.git" }
 
 id-arena = "^2.2.1"
 arena-traits = {version="^0.2.3",features=["id-arena"]}
@@ -39,19 +39,19 @@ ssa-reloop-03 = { version = "0.3.0-alpha.2", package = "ssa-reloop" ,git="https:
 
 
 
-swc_atoms = "^9.0.0"
-swc_common = "^19.0.0"
-swc_ecma_ast = "^21.0.0"
-swc_ecma_compat_es2015 = "^43.0.0"
-swc_ecma_minifier = "^46.0.0"
-swc_ecma_transforms_base = "^38.0.0"
-swc_ecma_transforms_optimization = "^40.0.0"
-swc_ecma_utils = "^27.0.0"
-swc_ecma_visit = "^21.0.0"
-swc_bundler = "^44.0.0"
-swc_ecma_loader = "^19.0.0"
-swc_ecma_parser = "^35.0.0"
-swc_ecma_codegen = "^24"
+swc_atoms = "^11.0.0"
+swc_common = "^28.0.0"
+swc_ecma_ast = "^31.0.1"
+swc_ecma_compat_es2015 = "^58.0.1"
+swc_ecma_minifier = "^65.0.8"
+swc_ecma_transforms_base = "^52.0.5"
+swc_ecma_transforms_optimization = "^55.0.3"
+swc_ecma_utils = "^37.1.2"
+swc_ecma_visit = "^31.0.0"
+swc_bundler = "^59.0.1"
+swc_ecma_loader = "^29.0.1"
+swc_ecma_parser = "^48.1.2"
+swc_ecma_codegen = "^34.0.2"
 
 
 portal-solutions-swibb = {version="^0.6.0-alpha.1",git="https://github.com/portal-co/swibb.git"}

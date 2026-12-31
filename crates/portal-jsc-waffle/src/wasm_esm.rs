@@ -1172,11 +1172,14 @@ fn instancify(path: &str, module: &mut Module<'static>) -> Result<InstanceLayout
             value: StorageType::Val(i8_array_null),
             mutable: true,
         });
-        let max_pages = memory.maximum_pages.unwrap_or(if memory.memory64 {
-            1 << 48
-        } else {
-            65536
-        }) as u64;
+        let max_pages = memory
+            .maximum_pages
+            .map(|pages| pages as u64)
+            .unwrap_or(if memory.memory64 {
+                1u64 << 48
+            } else {
+                65536
+            });
         memory_limits.push((memory.memory64, max_pages.saturating_mul(65536)));
     }
     let inst_ty = module.signatures.push(SignatureData::Struct {

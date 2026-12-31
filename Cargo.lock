@@ -1954,6 +1954,7 @@ checksum = "bd561b504f0baa18b1b44c277bb216367ce6176900117aa0041d6a22f9c8f67a"
 [[package]]
 name = "portal-solutions-swibb"
 version = "0.6.0-alpha.1"
+source = "git+https://github.com/portal-co/swibb.git#77786302b6f4e36a485d3bb9a667c908e9f64e0f"
 dependencies = [
  "impl-trait-for-tuples",
  "swc_atoms",
@@ -3669,10 +3670,6 @@ name = "rv-asm"
 version = "0.2.1"
 
 [[patch.unused]]
-name = "portal-jsc-simpl-js"
-version = "0.8.0-pre.11"
-
-[[patch.unused]]
 name = "portal-jsc-swc-opt-ssa"
 version = "0.8.0-pre.11"
 
@@ -3693,6 +3690,10 @@ name = "portal-jit-host-names"
 version = "0.1.0"
 
 [[patch.unused]]
+name = "thin-mcp"
+version = "0.1.0"
+
+[[patch.unused]]
 name = "lazy-repo"
 version = "0.1.0"
 
@@ -3702,10 +3703,6 @@ version = "0.1.0"
 
 [[patch.unused]]
 name = "lazy-repo-std"
-version = "0.1.0"
-
-[[patch.unused]]
-name = "thin-mcp"
 version = "0.1.0"
 
 [[patch.unused]]
